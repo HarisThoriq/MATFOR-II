@@ -1,0 +1,104 @@
+Asal: Gerbang | Tujuan: Asrama
+
+Langkah 1: simpul dipilih = Gerbang (jarak 0)
+Simpul            Jarak Induk         
+Gerbang               0 -             
+Rektorat            300 Gerbang       
+Perpustakaan        INF -             
+FST                 INF -             
+FEB                 INF -             
+Masjid              450 Gerbang       
+Kantin              INF -             
+Asrama              INF -             
+
+Langkah 2: simpul dipilih = Rektorat (jarak 300)
+Simpul            Jarak Induk         
+Gerbang               0 -             
+Rektorat            300 Gerbang       
+Perpustakaan        500 Rektorat      
+FST                 800 Rektorat      
+FEB                 INF -             
+Masjid              450 Gerbang       
+Kantin              INF -             
+Asrama              INF -             
+
+Langkah 3: simpul dipilih = Masjid (jarak 450)
+Simpul            Jarak Induk         
+Gerbang               0 -             
+Rektorat            300 Gerbang       
+Perpustakaan        500 Rektorat      
+FST                 800 Rektorat      
+FEB                 INF -             
+Masjid              450 Gerbang       
+Kantin              800 Masjid        
+Asrama             1050 Masjid        
+
+Langkah 4: simpul dipilih = Perpustakaan (jarak 500)
+Simpul            Jarak Induk         
+Gerbang               0 -             
+Rektorat            300 Gerbang       
+Perpustakaan        500 Rektorat      
+FST                 750 Perpustakaan  
+FEB                 900 Perpustakaan  
+Masjid              450 Gerbang       
+Kantin              800 Masjid        
+Asrama             1050 Masjid        
+
+Langkah 5: simpul dipilih = FST (jarak 750)
+Simpul            Jarak Induk         
+Gerbang               0 -             
+Rektorat            300 Gerbang       
+Perpustakaan        500 Rektorat      
+FST                 750 Perpustakaan  
+FEB                 900 Perpustakaan  
+Masjid              450 Gerbang       
+Kantin              800 Masjid        
+Asrama             1050 Masjid        
+
+Langkah 6: simpul dipilih = Kantin (jarak 800)
+Simpul            Jarak Induk         
+Gerbang               0 -             
+Rektorat            300 Gerbang       
+Perpustakaan        500 Rektorat      
+FST                 750 Perpustakaan  
+FEB                 900 Perpustakaan  
+Masjid              450 Gerbang       
+Kantin              800 Masjid        
+Asrama             1000 Kantin        
+
+Langkah 7: simpul dipilih = FEB (jarak 900)
+Simpul            Jarak Induk         
+Gerbang               0 -             
+Rektorat            300 Gerbang       
+Perpustakaan        500 Rektorat      
+FST                 750 Perpustakaan  
+FEB                 900 Perpustakaan  
+Masjid              450 Gerbang       
+Kantin              800 Masjid        
+Asrama             1000 Kantin        
+
+Langkah 8: simpul dipilih = Asrama (jarak 1000)
+Simpul            Jarak Induk         
+Gerbang               0 -             
+Rektorat            300 Gerbang       
+Perpustakaan        500 Rektorat      
+FST                 750 Perpustakaan  
+FEB                 900 Perpustakaan  
+Masjid              450 Gerbang       
+Kantin              800 Masjid        
+Asrama             1000 Kantin        
+
+Jalur terpendek: Gerbang -> Masjid -> Kantin -> Asrama
+Total jarak    : 1000 meter
+
+Jarak terpendek dari Gerbang ke semua simpul:
+  Gerbang            0 m
+  Rektorat         300 m
+  Perpustakaan     500 m
+  FST              750 m
+  FEB              900 m
+  Masjid           450 m
+  Kantin           800 m
+  Asrama          1000 m
+
+[Visual] gambar disimpan: Dijkstra_Visual.png

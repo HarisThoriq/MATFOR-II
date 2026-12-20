@@ -1,0 +1,6 @@
+Judul: Analisis Durasi Berlari Berdasarkan Umur dan Berat Badan Manusia Menggunakan Regresi Linear Berganda
+Penulis: Muhammad Thonthowi
+Terbitan: Jurnal Riset Informatika dan Teknologi Informasi (JRITI), Vol. 3 No. 2, hal. 311-316 (E-ISSN 3109-8959)
+Tahun: 2025
+Tautan / DOI: https://ejurnal.jejaringppm.org/index.php/jriti
+Asal berkas: Berkas PDF jurnal disertakan di folder ini

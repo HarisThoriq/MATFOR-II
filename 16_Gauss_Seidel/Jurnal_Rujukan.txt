@@ -1,0 +1,6 @@
+Judul: Metode Gauss-Seidel dan Generalisasi Gauss-Seidel untuk Menyelesaikan Sistem Persamaan Linear Kompleks (Contoh Kasus: SPL Kompleks dengan 4 persamaan dan 4 variabel)
+Penulis: Fitri Aryani, Leni Tri Lestari
+Terbitan: Jurnal Sains Matematika dan Statistika (JSMS), Vol. 2 No. 2 (Juli 2016), hal. 21-31 (ISSN 2460-4542)
+Tahun: 2016
+Tautan / DOI: https://ejournal.uin-suska.ac.id/index.php/JSMS/article/download/3135/2004
+Asal berkas: Cari sendiri: unduh PDF dari tautan. Sudah dicek isinya. Rumus: ya. Contoh hitungan: ya (SPL kompleks 4x4, tabel iterasi). Kode: tidak ada listing (dihitung dengan Maple 13).

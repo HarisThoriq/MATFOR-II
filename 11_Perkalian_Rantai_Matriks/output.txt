@@ -1,0 +1,42 @@
+=== Kasus 1: tiga matriks ===
+A1 berukuran 10 x 30
+A2 berukuran 30 x 5
+A3 berukuran 5 x 60
+Tabel m (biaya minimum):
+              1        2        3
+     1        0     1500     4500
+     2        -        0     9000
+     3        -        -        0
+Tabel s (titik pemisah k):
+              1        2        3
+     1        0        1        2
+     2        -        0        2
+     3        -        -        0
+Pengurungan optimal : ((A1 x A2) x A3)
+Biaya minimum       : 4500 perkalian skalar
+
+=== Kasus 2: empat matriks ===
+A1 berukuran 40 x 20
+A2 berukuran 20 x 30
+A3 berukuran 30 x 10
+A4 berukuran 10 x 30
+Tabel m (biaya minimum):
+              1        2        3        4
+     1        0    24000    14000    26000
+     2        -        0     6000    12000
+     3        -        -        0     9000
+     4        -        -        -        0
+Tabel s (titik pemisah k):
+              1        2        3        4
+     1        0        1        1        3
+     2        -        0        2        3
+     3        -        -        0        3
+     4        -        -        -        0
+Pengurungan optimal : ((A1 x (A2 x A3)) x A4)
+Biaya minimum       : 26000 perkalian skalar
+
+=== Pembuktian dengan perkalian matriks nyata (Kasus 1) ===
+(A1 x A2) x A3 : 4500 perkalian skalar
+A1 x (A2 x A3) : 27000 perkalian skalar
+Hasil kedua urutan sama persis : true
+Penghematan: 83.3% dibanding urutan terburuk

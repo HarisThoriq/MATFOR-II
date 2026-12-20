@@ -1,0 +1,6 @@
+Judul: Modifikasi Garis Singgung Untuk Mempercepat Iterasi Pada Metode Newton Raphson
+Penulis: Maxrizal
+Terbitan: EULER: Jurnal Ilmiah Matematika, Sains dan Teknologi, Vol. 11 No. 2, hal. 351-360
+Tahun: 2023
+Tautan / DOI: https://ejurnal.ung.ac.id/index.php/Euler/article/download/23094/7765
+Asal berkas: Cari sendiri: unduh PDF dari tautan. Sudah dicek isinya. Rumus: ya. Tabel iterasi: ya. Kode: tidak ada listing (algoritma langkah demi langkah, dihitung dengan MATLAB).

@@ -1,0 +1,6 @@
+Judul: Aplikasi Eigen dalam Memastikan Kestabilan Gedung Tinggi terhadap Gempa
+Penulis: Theo Kurniady (13523154)
+Terbitan: Makalah IF2123 Aljabar Linier dan Geometri, Teknik Informatika, STEI ITB
+Tahun: 2024
+Tautan / DOI: (lihat PDF di folder ini)
+Asal berkas: Berkas PDF jurnal disertakan di folder ini

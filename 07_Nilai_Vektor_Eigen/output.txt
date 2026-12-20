@@ -1,0 +1,25 @@
+MATRIKS MASSA M (diagonal, kg) dan KEKAKUAN K (N/m)
+  3.00e+08  0.00e+00  0.00e+00  0.00e+00     |  8.00e+09 -4.00e+09  0.00e+00  0.00e+00
+  0.00e+00  2.60e+08  0.00e+00  0.00e+00     | -4.00e+09  8.00e+09 -4.00e+09  0.00e+00
+  0.00e+00  0.00e+00  2.20e+08  0.00e+00     |  0.00e+00 -4.00e+09  8.00e+09 -4.00e+09
+  0.00e+00  0.00e+00  0.00e+00  1.80e+08     |  0.00e+00  0.00e+00 -4.00e+09  4.00e+09
+
+HASIL: NILAI EIGEN, FREKUENSI ALAMI, PERIODE
+ Mode lambda (rad^2/s^2) omega (rad/s)       f (Hz)      T (s) Status vs gempa 0.1-1.0 Hz
+    1       2.243060     1.497685     0.238364     4.1953 DALAM rentang gempa (rawan resonansi)
+    2      16.410808     4.051026     0.644741     1.5510 DALAM rentang gempa (rawan resonansi)
+    3      37.794111     6.147692     0.978435     1.0220 DALAM rentang gempa (rawan resonansi)
+    4      59.573777     7.718405     1.228422     0.8141 di luar rentang gempa
+
+VEKTOR EIGEN (bentuk mode, dinormalkan: simpangan terbesar = 1)
+  Segmen     Mode 1     Mode 2     Mode 3     Mode 4
+       1    0.37516   -0.92697    1.00000    0.27618
+       2    0.68721   -0.71301   -0.83456   -0.68161
+       3    0.89906    0.26151   -0.61893    1.00000
+       4    1.00000    1.00000    0.88325   -0.59495
+
+VERIFIKASI max|(K - lambdaM)v| (relatif terhadap |Kv|)
+Mode 1: galat relatif = 2.553e-15
+Mode 2: galat relatif = 1.463e-15
+Mode 3: galat relatif = 5.047e-16
+Mode 4: galat relatif = 2.911e-16

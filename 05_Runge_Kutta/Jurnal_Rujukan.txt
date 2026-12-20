@@ -1,0 +1,6 @@
+Judul: Implementasi Metode Runge-Kutta dalam Simulasi Lintasan Peluru pada Medan Gravitasi Bumi
+Penulis: Vena Yurinda Saragih, Giovani Br Surbakti, Nia Elovani Br Munthe, Syabila Amalia Wardani
+Terbitan: Bilangan: Jurnal Ilmiah Matematika, Kebumian dan Angkasa, Vol. 2 No. 5, hal. 41-50
+Tahun: 2024
+Tautan / DOI: https://doi.org/10.62383/bilangan.v2i5.272
+Asal berkas: Berkas PDF jurnal disertakan di folder ini

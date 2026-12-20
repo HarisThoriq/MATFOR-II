@@ -1,0 +1,6 @@
+Judul: Interpolasi Polinomial Legendre dengan Metode Penyelesaian Polinom Newton dan Algoritma Neville
+Penulis: Hidayatullah, Rachmaniah M. Hariastuti
+Terbitan: TRANSFORMASI: Jurnal Pendidikan Matematika & Matematika, Vol. 1 No. 2 (Universitas PGRI Banyuwangi)
+Tahun: 2017
+Tautan / DOI: (lihat PDF di folder ini)
+Asal berkas: Berkas PDF jurnal disertakan di folder ini

@@ -1,0 +1,6 @@
+Judul: Implementasi Algoritma Dijkstra untuk Menentukan Rute Terpendek dari Universitas Negeri Medan Menuju Thamrin Plaza Medan
+Penulis: Abdurrahman, Anggi Nur Ananda Saragih, Dinda Kartika, Niquita Sepha Kanaya, Tri Annisya Aini Nasution
+Terbitan: MATHunesa: Jurnal Ilmiah Matematika, Vol. 13 No. 01, hal. 147-156
+Tahun: 2025
+Tautan / DOI: https://ejournal.unesa.ac.id/index.php/mathunesa/article/view/61987/48977
+Asal berkas: Cari sendiri: unduh PDF dari tautan. Sudah dicek isinya. Rumus: tidak eksplisit. Langkah manual dan tabel jarak: ya. Kode: Python (tampil di gambar, tanpa listing).

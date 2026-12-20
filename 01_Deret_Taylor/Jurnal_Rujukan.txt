@@ -1,0 +1,6 @@
+Judul: Analisis Numerik Gerak Jatuh Bebas: Penerapan Metode Deret Taylor dengan MATLAB
+Penulis: Rizal Muslim Sinaga, Safitra Randiawan Lubis, Fahra Pebiana Putri, Putri Harliana
+Terbitan: AR RUMMAN - Journal of Education and Learning Evaluation, Vol. 1 No. 2
+Tahun: 2024
+Tautan / DOI: E-ISSN 3047-0943 (lihat PDF di folder ini)
+Asal berkas: Berkas PDF jurnal disertakan di folder ini

@@ -1,0 +1,6 @@
+Judul: Rancang Bangun Aplikasi Penyelesaian Persamaan Linier Menggunakan Metode Gauss-Jordan Berbasis JavaFX
+Penulis: Rista Ifanka, Fajar Hardian Ferniansa, Nadya Husenti
+Terbitan: JIKA (Jurnal Informatika), Vol. 10 No. 1, hal. 59-66 (ISSN 2722-2713)
+Tahun: 2026
+Tautan / DOI: https://jurnal.umt.ac.id/index.php/jika/article/download/15435/6827
+Asal berkas: Cari sendiri: unduh PDF dari tautan. Sudah dicek isinya. Aplikasi JavaFX berbasis Java (cocok dengan bahasa Java kamu), tetapi tidak memuat rumus, contoh hitungan, atau listing kode di teks; langkah OBE hanya dalam gambar. Pertimbangkan jurnal pengganti.

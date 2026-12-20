@@ -1,0 +1,24 @@
+SPL: 4x1 - x2 + x3 = 7 ; 4x1 - 8x2 + x3 = -21 ; -2x1 + x2 + 5x3 = 15
+Cek dominan diagonal:
+Baris 1: |a11| = 4.0  >  jumlah lainnya = 2.0
+Baris 2: |a22| = 8.0  >  jumlah lainnya = 5.0
+Baris 3: |a33| = 5.0  >  jumlah lainnya = 3.0
+Hasil: dominan diagonal (konvergen dijamin)
+
+--- Iterasi Gauss-Seidel ---
+   k           x1           x2           x3     galat maks
+   1     1.750000     3.500000     3.000000       3.50e+00
+   2     1.875000     3.937500     2.962500       4.38e-01
+   3     1.993750     3.992188     2.999063       1.19e-01
+   4     1.998281     3.999023     2.999508       6.84e-03
+   5     1.999879     3.999878     2.999976       1.60e-03
+   6     1.999975     3.999985     2.999993       1.07e-04
+   7     1.999998     3.999998     3.000000       2.24e-05
+   8     2.000000     4.000000     3.000000       1.77e-06
+   9     2.000000     4.000000     3.000000       3.24e-07
+
+--- Perbandingan ---
+Metode          Iterasi           x1           x2           x3
+Gauss-Seidel          9     2.000000     4.000000     3.000000
+Jacobi               15     2.000000     4.000000     3.000000
+Solusi eksak   : x1 = 2, x2 = 4, x3 = 3

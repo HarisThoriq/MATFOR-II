@@ -1,0 +1,6 @@
+Judul: Implementasi Metode Euler untuk Penyelesaian Persamaan Diferensial pada Dinamika Populasi
+Penulis: Aprilia Cristina Sianturi, Bali Sahputri Br Tarigan, Tantory Yahya Purba, Valeri Agatha Br Sihombing
+Terbitan: Katalis Pendidikan: Jurnal Ilmu Pendidikan dan Matematika, Vol. 1 No. 4, hal. 36-44
+Tahun: 2024
+Tautan / DOI: https://doi.org/10.62383/katalis.v1i4.854
+Asal berkas: Berkas PDF jurnal disertakan di folder ini

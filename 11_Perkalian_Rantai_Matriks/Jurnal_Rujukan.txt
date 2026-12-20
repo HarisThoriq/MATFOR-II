@@ -1,0 +1,6 @@
+Judul: Hybrid optimization technique for matrix chain multiplication using Strassen's algorithm
+Penulis: Srinivasarao Thota, Thulasi Bikku, Rakshitha T, Tekle Gemechu Dinka, Bharati Ainapure, Rajak Shaik, Kranthi Kumar Singamaneni
+Terbitan: F1000Research (artikel jurnal internasional)
+Tahun: 2025
+Tautan / DOI: https://doi.org/10.12688/f1000research.162848.2
+Asal berkas: Cari sendiri: unduh PDF dari tautan. Sudah dicek isinya. Rumus: ya. Contoh hitungan: ya. Kode: ya (Python). Jurnal internasional, bahasa Inggris. Versi teks lengkap juga di https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12000801/

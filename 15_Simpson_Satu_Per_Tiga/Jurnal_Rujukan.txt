@@ -1,0 +1,6 @@
+Judul: Pengintegralan Menggunakan Aturan Simpson untuk Interval Titik yang Tidak Sama
+Penulis: Fitriani Fitriani, Akhmad Yusuf, Yuni Yulida
+Terbitan: Epsilon: Jurnal Matematika Murni dan Terapan, Vol. 13 No. 2 (Desember 2019), hal. 46-54
+Tahun: 2019
+Tautan / DOI: https://ppjp.ulm.ac.id/journals/index.php/epsilon/article/download/2469/2059
+Asal berkas: Cari sendiri: unduh PDF dari tautan. Sudah dicek isinya. Rumus: ya (Simpson 1/3 dan 3/8, galat). Contoh hitungan: ya. Kode: tidak ada.

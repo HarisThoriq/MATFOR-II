@@ -1,0 +1,6 @@
+Judul: Implementasi Fast Fourier Transform dalam Penyelesaian Persamaan Difusi Panas Satu Dimensi
+Penulis: Elsa Wisudawati Batubara, Pardomuan Sitompul
+Terbitan: Algoritma: Jurnal Matematika, Ilmu Pengetahuan Alam, Kebumian dan Angkasa, Vol. 2 No. 6, hal. 118-130
+Tahun: 2024
+Tautan / DOI: https://doi.org/10.62383/algoritma.v2i6.290
+Asal berkas: Berkas PDF jurnal disertakan di folder ini

@@ -1,0 +1,6 @@
+Judul: Penyelesaian Persamaan Non Linear Dengan Metode Bagi Dua Dan Posisi Palsu Menggunakan Excel Dan Matlab
+Penulis: Utami Fitriani, Salsabilla Ahadiyyah, Ari Wibowo
+Terbitan: Jurnal Derivat, Vol. 12 No. 2, hal. 148-161 (ISSN 2549-2616)
+Tahun: 2025
+Tautan / DOI: https://journal.upy.ac.id/index.php/derivat/article/download/7772/4721/31913
+Asal berkas: Cari sendiri: unduh PDF dari tautan. Sudah dicek isinya. Rumus: ya. Tabel iterasi: ya (sebagian gambar). Kode: MATLAB dan Excel (tangkapan layar).

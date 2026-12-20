@@ -1,0 +1,6 @@
+Judul: Implementasi Algoritma Rivest Shamir Adleman (RSA) dan Zero-Knowledge Proofs (ZKP) untuk Meningkatkan Keamanan Data Rekam Medis Elektronik
+Penulis: Abdila Lestari, Asep Id Hadiana, Melina
+Terbitan: Jurnal Algoritma (Institut Teknologi Garut), Vol. 22 No. 2, hal. 556-567
+Tahun: 2025
+Tautan / DOI: https://jurnal.itg.ac.id/index.php/algoritma/article/download/2360/1549/21323
+Asal berkas: Cari sendiri: unduh PDF dari tautan. Sudah dicek isinya. Rumus RSA: ya. Contoh hitungan angka: tidak. Kode: tidak ada listing (simulasi Python).

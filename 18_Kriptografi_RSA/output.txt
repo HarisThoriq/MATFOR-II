@@ -1,0 +1,27 @@
+=== Pembangkitan Kunci ===
+p = 61, q = 53
+n = p*q = 3233
+phi(n) = (p-1)(q-1) = 3120
+FPB(e, phi) = 1 (harus 1)
+Euclid diperluas: 17*(-367) + 3120*(2) = 1
+d = e^-1 mod phi = 2753  (cek: e*d mod phi = 1)
+Kunci publik (e, n) = (17, 3233) | Kunci privat (d, n) = (2753, 3233)
+
+=== Enkripsi dan Dekripsi per Karakter (kode ASCII) ===
+Huruf       m    c=m^e   m'=c^d Hasil 
+U          85     2310       85 U     
+I          73     1486       73 I     
+N          78     3165       78 N     
+J          74     1877       74 J     
+K          75      597       75 K     
+T          84     2159       84 T     
+Pesan asli  : UINJKT
+Pesan pulih : UINJKT
+
+=== Demo bilangan besar (integer Python tanpa batas) ===
+n = 998244359987710471
+e = 65537
+d = 78519762354634753
+Pesan m = 123456789012345
+Cipher c = 481649520542750598
+Dekripsi = 123456789012345
