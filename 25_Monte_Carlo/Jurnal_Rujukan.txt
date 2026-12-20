@@ -1,0 +1,6 @@
+Judul: Implementasi Algoritma Monte Carlo untuk Prediksi Jumlah Antrian Cuci Mobil dan Motor
+Penulis: Hendra Prasetya, Indyah Hartami Santi, Yusniarsi Primasari
+Terbitan: JATI (Jurnal Mahasiswa Teknik Informatika), Vol. 7 No. 5 (Oktober 2023)
+Tahun: 2023
+Tautan / DOI: https://ejournal.itn.ac.id/index.php/jati/article/download/7653/4700
+Asal berkas: Cari sendiri: unduh PDF dari tautan. Sudah dicek isinya. Rumus: ya. Hitungan: ya (distribusi, bilangan acak, akurasi 97,11%). Kode: tidak ada listing (PHP).

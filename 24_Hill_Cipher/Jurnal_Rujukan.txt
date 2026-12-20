@@ -1,0 +1,6 @@
+Judul: Kriptografi Hill-Chiper Menggunakan Modular Ganjil Dan Genap
+Penulis: Albinur Limbong
+Terbitan: Jurnal TeIKa (Universitas Advent Indonesia), Vol. 8 No. 2
+Tahun: 2018
+Tautan / DOI: https://jurnal.unai.edu/index.php/teika/article/download/663/504
+Asal berkas: Cari sendiri: unduh PDF dari tautan. Sudah dicek isinya. Rumus: ya. Contoh hitungan (KRIPTOGRAFI, kunci 2x2): ya. Kode: tidak ada.

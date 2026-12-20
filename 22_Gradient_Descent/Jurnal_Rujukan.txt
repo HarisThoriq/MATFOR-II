@@ -1,0 +1,6 @@
+Judul: Prediksi Penjualan Live Streaming dengan Regresi Linear Menggunakan Stochastic Gradient Descent
+Penulis: Ginda M. A. Siregar, Muhammad Farid Fitriansyah, Rizalul Akram, Irwanda Syahputra, Ade Zulkarnain Hasibuan
+Terbitan: Journal of Computer and Information System (J-CIS), Vol. 9 No. 1, hal. 194-205
+Tahun: 2026
+Tautan / DOI: https://ojs.unsulbar.ac.id/index.php/jcis/article/download/6329/2690/29695
+Asal berkas: Cari sendiri: unduh PDF dari tautan. Sudah dicek isinya. Rumus update gradient descent: ya. Langkah hitungan: tidak. Kode: tidak ada.

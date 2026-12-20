@@ -1,0 +1,6 @@
+Judul: Optimasi Masalah Knapsack 0-1 dengan Menggunakan Pemrograman Dinamis
+Penulis: Zahra Zharifah Anwar, Caturiyati
+Terbitan: Jurnal Kajian dan Terapan Matematika (UNY), Vol. 11 No. 1 (Maret 2025), hal. 64-72, DOI 10.21831/jktm.v11i1.22844
+Tahun: 2025
+Tautan / DOI: https://journal.student.uny.ac.id/jktm/article/download/22844/19454
+Asal berkas: Cari sendiri: unduh PDF dari tautan. Sudah dicek isinya. Rumus rekurensi: ya. Tabel DP: ya. Pseudocode: ya. Python disebut tanpa listing.

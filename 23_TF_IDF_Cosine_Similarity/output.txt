@@ -1,0 +1,45 @@
+=== TF-IDF DAN COSINE SIMILARITY ===
+D1: belajar java dasar pemrograman
+D2: belajar python untuk analisis data
+D3: pemrograman java berorientasi objek
+D4: analisis data dengan statistik dan python
+Query: belajar pemrograman java
+
+Tabel IDF
+Kata             df      IDF
+analisis          2   1.6931
+belajar           2   1.6931
+berorientasi      1   2.3863
+dan               1   2.3863
+dasar             1   2.3863
+data              2   1.6931
+dengan            1   2.3863
+java              2   1.6931
+objek             1   2.3863
+pemrograman       2   1.6931
+python            2   1.6931
+statistik         1   2.3863
+untuk             1   2.3863
+
+Matriks TF-IDF
+Kata                 D1       D2       D3       D4    Query
+analisis         0.0000   0.3386   0.0000   0.2822   0.0000
+belajar          0.4233   0.3386   0.0000   0.0000   0.5644
+berorientasi     0.0000   0.0000   0.5966   0.0000   0.0000
+dan              0.0000   0.0000   0.0000   0.3977   0.0000
+dasar            0.5966   0.0000   0.0000   0.0000   0.0000
+data             0.0000   0.3386   0.0000   0.2822   0.0000
+dengan           0.0000   0.0000   0.0000   0.3977   0.0000
+java             0.4233   0.0000   0.4233   0.0000   0.5644
+objek            0.0000   0.0000   0.5966   0.0000   0.0000
+pemrograman      0.4233   0.0000   0.4233   0.0000   0.5644
+python           0.0000   0.3386   0.0000   0.2822   0.0000
+statistik        0.0000   0.0000   0.0000   0.3977   0.0000
+untuk            0.0000   0.4773   0.0000   0.0000   0.0000
+
+Peringkat dokumen untuk query "belajar pemrograman java"
+Rank   Cosine     Dokumen
+1      0.7757     D1: belajar java dasar pemrograman
+2      0.4725     D3: pemrograman java berorientasi objek
+3      0.2360     D2: belajar python untuk analisis data
+4      0.0000     D4: analisis data dengan statistik dan python

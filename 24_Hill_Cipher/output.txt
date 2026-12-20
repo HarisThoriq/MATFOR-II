@@ -1,0 +1,34 @@
+=== HILL CIPHER ===
+
+--- Kunci 2 x 2 ---
+Matriks kunci K:
+  [   3   3 ]
+  [   2   5 ]
+det(K) = 9 -> mod 26 = 9, invers det = 3
+Invers K^-1 (mod 26):
+  [  15  17 ]
+  [  20   9 ]
+Plaintext  : MATEMATIKAINFORMATIKAX
+Ciphertext : KYRGKYDAEULDFCJQFRCORL
+Dekripsi   : MATEMATIKAINFORMATIKAX  (cocok)
+
+--- Kunci 3 x 3 ---
+Matriks kunci K:
+  [   6  24   1 ]
+  [  13  16  10 ]
+  [  20  17  15 ]
+det(K) = 441 -> mod 26 = 25, invers det = 25
+Invers K^-1 (mod 26):
+  [   8   5  10 ]
+  [  21   8  21 ]
+  [  21  12   8 ]
+Plaintext  : UINSYARIFHIDAYATULLAH
+Ciphertext : NYDIUONJFDPJEUSHBBVFN
+Dekripsi   : UINSYARIFHIDAYATULLAH  (cocok)
+
+--- Kunci tidak valid ---
+Matriks kunci K:
+  [   2   4 ]
+  [   1   2 ]
+det(K) = 0 -> mod 26 = 0, invers det = -1
+Galat: Kunci tidak valid, det = 0 tidak koprima dengan 26

@@ -1,0 +1,6 @@
+Judul: Implementasi K-Means dan K-Nearest Neighbor untuk Klasifikasi Status Gizi Balita (Studi Kasus: Gizi Balita Desa Suka Damai 2024)
+Penulis: Ayu Risma Agustina, Andri Azmul Fauzi, Syaripuddin
+Terbitan: MATHunesa: Jurnal Ilmiah Matematika, Vol. 14 No. 2
+Tahun: 2026
+Tautan / DOI: https://ejournal.unesa.ac.id/index.php/mathunesa/article/view/77634/57232
+Asal berkas: Cari sendiri: unduh PDF dari tautan. Sudah dicek isinya. Rumus: ya. Langkah hitungan: tidak (hanya tabel hasil). Kode: tidak ada.

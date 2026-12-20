@@ -1,0 +1,6 @@
+Judul: Implementasi Algoritma Naive Bayes dalam Klasifikasi Penerima Bantuan Pangan Non Tunai (BPNT) Berbasis Web (Studi Kasus: Kelurahan Cengkeh Turi)
+Penulis: Desti Syafrida Aini, Didi Febrian, Hamidah Nasution, Said Iskandar Al Idrus, Zulfahmi Indra
+Terbitan: JATI (Jurnal Mahasiswa Teknik Informatika), Vol. 9 No. 3 (Juni 2025)
+Tahun: 2025
+Tautan / DOI: https://ejournal.itn.ac.id/jati/article/download/13770/7639/
+Asal berkas: Cari sendiri: unduh PDF dari tautan. Sudah dicek isinya. Rumus: ya. Hitungan prior, likelihood, akurasi: ya. Kode: tidak ada listing (PHP).
